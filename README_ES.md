@@ -32,6 +32,12 @@
 
 ---
 
+## Interfaz Gráfica de Usuario (GUI)
+
+<p align="center">
+  <img src="raptor_gui.png" alt="Interfaz Gráfica de Usuario de Raptor NNUE" width="760">
+</p>
+
 ## Proyectos Relacionados de [@Coconut3600](https://github.com/Coconut3600)
 
 * **[BB-Zero](https://github.com/Coconut3600/BB-Zero)** — Motor de Damas Clásicas estilo AlphaZero entrenado desde cero.
