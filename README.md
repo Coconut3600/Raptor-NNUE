@@ -35,7 +35,7 @@
 ## Graphical User Interface (GUI)
 
 <p align="center">
-  <img src="Raptor_gui.png" alt="Raptor NNUE Graphical User Interface" width="760">
+  <img src="raptor_gui.png" alt="Raptor NNUE Graphical User Interface" width="760">
 </p>
 
 ## Related Projects by [@Coconut3600](https://github.com/Coconut3600)
