@@ -19,7 +19,7 @@ Raptor is built on three core pillars:
 2. **Modern Open-Source Search & NNUE (Inspired by Stockfish):**  
    Adapts proven open-source concepts from **Stockfish**—including Lazy SMP, Negamax PVS, IIR, RFP, LMP, phase-differentiated LMR, History Gravity, and quantized `int16` NNUE evaluation—recalibrated specifically for the tactical and flying-king dynamics of Spanish Checkers.
 3. **Pragmatic Tactical Search & Adaptation (Inspired by David Kittinger & Floyd Mayweather Jr.):**  
-   Draws inspiration from the classic work of chess programming pioneer **David Kittinger**, emphasizing sharp tactical extensions, practical time management, and active, fighting play, paired with an **adaptive ring-IQ approach inspired by boxer Floyd Mayweather Jr.**—reading the opponent's rhythm and adjusting mid-bout rather than relying on a single rigid script.
+   Draws inspiration from the classic work of chess programming pioneer **David Kittinger**, emphasizing sharp tactical extensions, practical time management, and active, fighting play, paired with an **adaptive ring-IQ approach inspired by boxer Floyd Mayweather Jr.**—to make adjustments.
 
 ---
 
