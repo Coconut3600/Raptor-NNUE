@@ -19,7 +19,7 @@ Raptor está construido sobre tres pilares fundamentales:
 2. **Búsqueda Moderna de Código Abierto y NNUE (Inspirado en Stockfish):**  
    Adapta técnicas probadas de código abierto de **Stockfish** —como Lazy SMP, Negamax PVS, IIR, RFP, LMP, LMR diferenciado por fase, History Gravity y evaluación neuronal NNUE cuantizada en `int16`—, recalibradas específicamente para la táctica y las damas voladoras de las Damas Españolas.
 3. **Filosofía de Búsqueda Táctica Pragmática y Adaptación (Inspirada en David Kittinger y Floyd Mayweather Jr.):**  
-   Toma inspiración de la obra clásica del pionero de la programación de ajedrez **David Kittinger**, priorizando extensiones tácticas agudas, manejo práctico del tiempo y un estilo de juego activo y combativo, junto con una técnica de adaptación inspirada en el boxeador **Floyd Mayweather Jr.** para leer el ritmo del rival y ajustar el planteamiento durante el combate.
+   Toma inspiración de la obra clásica del pionero de la programación de ajedrez **David Kittinger**, priorizando extensiones tácticas agudas, manejo práctico del tiempo y un estilo de juego activo y combativo, junto con una técnica de adaptación inspirada en el boxeador **Floyd Mayweather Jr.** para hacer ajustes.
 
 ---
 
